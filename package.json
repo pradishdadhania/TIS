@@ -1,0 +1,13 @@
+{
+  "name": "tis-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TIS Engine one-page website, admin dashboard and client portal",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/app.test.js"
+  }
+}
